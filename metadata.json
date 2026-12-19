@@ -1,0 +1,6 @@
+{
+  "name": "Embervale",
+  "description": "A sunlit 2D top-down sword-dash and parry arena game set in an autumn mountain shrine courtyard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
